@@ -20,7 +20,7 @@ def missing_packages(base_url: str) -> bool:
     initial_req = requests.get(base_url, allow_redirects=False)
     initial_req.raise_for_status()
     url = initial_req.headers["Location"]
-    filename = url.split("/")[-1]
+    filename = "discord-%s.deb" % url.split("/")[-2]
 
     return filename not in packages or (len(argv) > 1 and argv[1] == "--force")
 
