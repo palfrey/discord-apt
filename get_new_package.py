@@ -75,7 +75,7 @@ for version in versions.values():
 
 if not any_missing:
     print("All already downloaded")
-    exit(1)
+    exit(2)
 
 print("Downloading all")
 for version in versions.values():
