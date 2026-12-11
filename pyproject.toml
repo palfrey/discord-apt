@@ -1,0 +1,10 @@
+[project]
+name = "discord-apt"
+version = "0.1.0"
+description = "APT repository for Discord"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "requests==2.33.0",
+  "packaging==26.0",    
+]

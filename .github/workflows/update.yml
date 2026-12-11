@@ -21,20 +21,16 @@ jobs:
           PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}      
         run: |
           echo -n "$PRIVATE_KEY" | base64 --decode | gpg --pinentry-mode loopback --batch --import
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: 3.14
-          cache: 'pip'
+      - name: Install asdf & tools
+        uses: asdf-vm/actions/install@v4
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          uv sync
       - name: Update packages
         env: 
             KEY_PASSPHRASE: ${{ secrets.KEY_PASSPHRASE }}
         run: |
-            python get_new_package.py || exit 0
+            uv run get_new_package.py || exit 0
             ls -l debian/pool
             sudo apt install -y apt-utils
             make debian/Release.gpg
