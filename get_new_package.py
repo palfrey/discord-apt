@@ -30,7 +30,7 @@ def get_all_packages(json_package_path: str, base_url: str) -> None:
     initial_req = requests.get(base_url, allow_redirects=False)
     initial_req.raise_for_status()
     url = initial_req.headers["Location"]
-    filename = url.split("/")[-1]
+    filename = "discord-%s.deb" % url.split("/")[-2]
 
     packages_list = Path(json_package_path)
     with packages_list.open() as raw_packages:
@@ -55,15 +55,15 @@ def get_all_packages(json_package_path: str, base_url: str) -> None:
 
 versions = {
     "stable": {
-        "url": "https://discord.com/api/download?platform=linux&format=deb",
+        "url": "https://discord.com/api/downloads/distributions/app/installers/latest?arch=x64&channel=stable&platform=linux",
         "package_json": "stable_packages.json"
     },
     "ptb": {
-        "url": "https://discord.com/api/download/ptb?platform=linux&format=deb",
+        "url": "https://discord.com/api/downloads/distributions/app/installers/latest?arch=x64&channel=ptb&platform=linux&format=deb",
         "package_json": "ptb_packages.json"
     },
     "canary": {
-        "url": "https://discord.com/api/download/canary?platform=linux&format=deb",
+        "url": "https://discord.com/api/downloads/distributions/app/installers/latest?arch=x64&channel=canary&platform=linux&format=deb",
         "package_json": "canary_packages.json"
     }
 }
