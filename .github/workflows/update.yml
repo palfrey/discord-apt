@@ -30,6 +30,7 @@ jobs:
         env: 
             KEY_PASSPHRASE: ${{ secrets.KEY_PASSPHRASE }}
         run: |
+            set +e
             uv run get_new_package.py
             retVal=$?
             # All already downloaded
@@ -40,6 +41,7 @@ jobs:
             if [ $retVal -eq 1 ]; then
                 exit 1
             fi
+            set -e
             ls -l debian/pool
             sudo apt install -y apt-utils
             make debian/Release.gpg
