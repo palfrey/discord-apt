@@ -31,8 +31,8 @@ This allows Discord to start even when a newer version is available, with update
 
 This should not be needed, as `.github/workflows/update.yml` should do this, but just in case..
 
-1. `pip install -r requirements.txt`
-2. `python get_new_package.py`
+1. `uv sync`
+2. `uv run get_new_package.py`
    - If this says `already have discord-<version>.deb` and there's no new .debs in the repo, there's nothing to do further.
 3. `export KEY_PASSPHRASE=<key phrase for the Discord Apt Repository key>`
 4. `make debian/Release.gpg`, which should regenerate all the other files.
