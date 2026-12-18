@@ -113,25 +113,6 @@ Description: Chat for Communities and Friends
  hang out, and stay close with your friends and communities.
 
 Package: discord-ptb
-Version: 1.0.233
-Architecture: amd64
-Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9912
-Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
-Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./pool/discord-1.0.233.deb
-Size: 4644932
-MD5sum: 06b80a6d544c1c141d3b6454a66baa61
-SHA1: 2fcbd81d77ffefbe458d447d904b99033b0befc9
-SHA256: 80cbb26f2a387cbcce20c533357b9e83b54099bacb38b5099712789fe9f3501c
-Section: net
-Priority: optional
-Homepage: https://discord.com
-Description: Chat for Communities and Friends
- Discord is the easiest way to communicate over voice, video, and text. Chat,
- hang out, and stay close with your friends and communities.
-
-Package: discord-ptb
 Version: 1.0.234
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
@@ -162,6 +143,25 @@ Size: 4646196
 MD5sum: ce7f34b7e78855331d85419a28505a2f
 SHA1: e61e1fb91d4607c5842e5e933b2739fed24c39db
 SHA256: f6d52c32c02a95ce9752e2b90e1a93cb6fd19deeb44187a7db531ee99330a8f8
+Section: net
+Priority: optional
+Homepage: https://discord.com
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
+Package: discord-ptb
+Version: 1.0.236
+Architecture: amd64
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Installed-Size: 9912
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Filename: ./pool/discord-1.0.236.deb
+Size: 4646188
+MD5sum: d2bacfaeb6a19324df1d5f29ab39398c
+SHA1: d1440f52e89596a06d4a81c346d30645a8ebbe84
+SHA256: 5141bca6b3ad6d291bf802f876af4bc14e50e4a9a34bf674a64e9f2403f3cdb3
 Section: net
 Priority: optional
 Homepage: https://discord.com
