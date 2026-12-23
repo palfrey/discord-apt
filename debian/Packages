@@ -56,25 +56,6 @@ Description: Chat for Communities and Friends
  hang out, and stay close with your friends and communities.
 
 Package: discord-canary
-Version: 1.0.2594
-Architecture: amd64
-Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9944
-Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
-Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./pool/discord-1.0.2594.deb
-Size: 4678980
-MD5sum: e36e7a8cbd043039da61d536bdecd197
-SHA1: f84dff633ea81613330562ea3fe42c18bbcd40fe
-SHA256: 64fc9005a76017bbf5a16f5bae97cdd597ed23feec2a4f9daa0203d935479265
-Section: net
-Priority: optional
-Homepage: https://discord.com
-Description: Chat for Communities and Friends
- Discord is the easiest way to communicate over voice, video, and text. Chat,
- hang out, and stay close with your friends and communities.
-
-Package: discord-canary
 Version: 1.0.2596
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
@@ -112,18 +93,18 @@ Description: Chat for Communities and Friends
  Discord is the easiest way to communicate over voice, video, and text. Chat,
  hang out, and stay close with your friends and communities.
 
-Package: discord-ptb
-Version: 1.0.234
+Package: discord-canary
+Version: 1.0.2599
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9912
+Installed-Size: 9944
 Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
 Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./pool/discord-1.0.234.deb
-Size: 4645058
-MD5sum: 8dab325e8757df91486ea88cf80814f9
-SHA1: 7d911c543b9cbfc7d26f4d20e681bdfbb4ccd977
-SHA256: eb9b9b288c5493db433e6d38a515e94c5e998ebe3fbf6e090c3b92389adabfa6
+Filename: ./pool/discord-1.0.2599.deb
+Size: 4679034
+MD5sum: 6930d12e2dc7ad25e70bae1f60405d1b
+SHA1: 555fa444829da2936f8ecfa0abe6c30fa6b9eb61
+SHA256: a0b2f5383951acb36485a93ddf580a23e51f7d6d5f2ac0d00abf7b7553d11a6f
 Section: net
 Priority: optional
 Homepage: https://discord.com
@@ -162,6 +143,25 @@ Size: 4646188
 MD5sum: d2bacfaeb6a19324df1d5f29ab39398c
 SHA1: d1440f52e89596a06d4a81c346d30645a8ebbe84
 SHA256: 5141bca6b3ad6d291bf802f876af4bc14e50e4a9a34bf674a64e9f2403f3cdb3
+Section: net
+Priority: optional
+Homepage: https://discord.com
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
+Package: discord-ptb
+Version: 1.0.237
+Architecture: amd64
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Installed-Size: 9912
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Filename: ./pool/discord-1.0.237.deb
+Size: 4646196
+MD5sum: 5593b84675d93c5b11819e08d938ccbc
+SHA1: e3eb5485cbabe0fc794641e9a4f25678018ac117
+SHA256: 1302e9847669aed0fa93a6c4d158890df0c41413027847805090c31db36a0efe
 Section: net
 Priority: optional
 Homepage: https://discord.com
